@@ -1,50 +1,68 @@
-# Welcome to your Expo app 👋
+# 📱 Pokédex App (React Native & Expo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+¡Bienvenido al proyecto **Pokédex**! 👋 
 
-## Get started
+Esta es una aplicación móvil desarrollada con **React Native** y **Expo** que permite explorar, buscar y visualizar información detallada sobre distintos Pokémon.
 
-1. Install dependencies
+## 🚀 Características Principales
+
+- **Listado de Pokémon:** Visualiza una lista infinita de Pokémon con su respectiva información básica.
+- **Búsqueda:** Encuentra fácilmente a tus Pokémon favoritos por nombre o ID.
+- **Detalles del Pokémon:** Accede a información completa incluyendo tipos, estadísticas, sprites y colores personalizados basados en la imagen del Pokémon.
+- **Arquitectura Limpia:** El proyecto está estructurado utilizando principios de Clean Architecture (Domain, Infrastructure, Presentation, Actions).
+
+## 🛠️ Tecnologías y Librerías Utilizadas
+
+El proyecto utiliza un stack moderno para el ecosistema de React Native:
+
+- **[Expo](https://expo.dev/)**: Framework para desarrollo rápido en React Native.
+- **[Expo Router](https://docs.expo.dev/router/introduction/)**: Enrutamiento basado en sistema de archivos.
+- **[React Navigation](https://reactnavigation.org/)**: Manejo de navegación por tabs y stacks.
+- **[TanStack Query (React Query)](https://tanstack.com/query/latest)**: Manejo del estado del servidor, caché y peticiones asíncronas.
+- **[Axios](https://axios-http.com/)**: Cliente HTTP para consumir las APIs (por ejemplo la PokéAPI).
+- **[React Native Paper](https://callstack.github.io/react-native-paper/)**: Biblioteca de componentes UI basados en Material Design.
+- **TypeScript**: Tipado estático para mayor seguridad y mantenibilidad del código.
+
+## 📂 Estructura del Proyecto
+
+El código fuente principal se encuentra dentro de la carpeta `src/`, organizado de la siguiente manera:
+
+```
+src/
+ ├── actions/         # Casos de uso e interacciones con la API (ej. get-pokemons)
+ ├── config/          # Configuraciones globales (tema, clientes HTTP)
+ ├── domain/          # Entidades centrales de la aplicación, tipos e interfaces
+ ├── infrastructure/  # Implementaciones para interactuar con servicios externos / DTOs
+ └── presentation/    # Componentes de UI, hooks personalizados y pantallas
+```
+Los puntos de entrada de la aplicación se gestionan a través del directorio root `app/` utilizando Expo Router.
+
+## ⚙️ Requisitos Previos
+
+Asegúrate de tener instalado:
+- [Node.js](https://nodejs.org/) (versión LTS recomendada)
+- [Git](https://git-scm.com/)
+- [Expo CLI](https://docs.expo.dev/get-started/installation/)
+
+## 🏃‍♂️ Cómo ejecutar el proyecto
+
+1. **Clona el repositorio** o descarga el código fuente.
+2. **Instala las dependencias**:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. **Inicia la aplicación**:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+Una vez que el servidor de desarrollo esté en marcha, puedes abrir la aplicación de las siguientes maneras:
+- **Expo Go App**: Escanea el código QR desde la app de Expo Go en tu dispositivo móvil (Android/iOS).
+- **Emulador**: Presiona `a` para abrir en un emulador de Android o `i` para un simulador de iOS (requiere configuración previa).
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Desarrollado con ❤️ utilizando React Native + Expo.
